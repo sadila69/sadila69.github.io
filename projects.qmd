@@ -1,0 +1,9 @@
+---
+title: "Projects"
+listing:
+  contents: projects
+  type: grid
+  sort: "date desc"
+---
+
+Here are some projects I completed in STAT 545 at UBC.

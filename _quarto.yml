@@ -1,22 +1,27 @@
 project:
-  output-dir: docs
   type: website
+  output-dir: docs
 
 website:
-  title: "sadila69.github.io"
+  title: "Sadila Jayasinghe"
+  favicon: images/favicon.png
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - text: "Academics"
+        menu:
+          - href: courses.qmd
+            text: Courses
+          - href: projects.qmd
+            text: Projects
+    right:
+      - icon: github
+        href: https://github.com/sadila69
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: flatly
     css: styles.css
     toc: true
-
-editor: visual
 

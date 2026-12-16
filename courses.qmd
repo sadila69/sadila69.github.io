@@ -1,0 +1,33 @@
+---
+title: "Courses"
+date-modified: last-modified
+---
+
+::: callout-note
+## Note
+
+Course names link to their descriptions in the UBC course calendar.
+:::
+
+## Current Courses
+
+| Course | Title | Institution |
+|----|----|----|
+| [STAT 545](https://stat545.stat.ubc.ca) | Exploratory Data Analysis | UBC |
+| [MATH 319](https://vancouver.calendar.ubc.ca/course-descriptions/courses/mathv-319-introduction-real-analysis) | Introduction to Real Analysis | UBC |
+| [CHEM 111](https://vancouver.calendar.ubc.ca/course-descriptions/courses/chemv-111-structure-bonding-and-equilibrium-chemistry) | Structure, Bonding, and Equilibrium in Chemistry | UBC |
+| [RUSS 101](https://vancouver.calendar.ubc.ca/course-descriptions/courses/russv-101-learning-russian-1) | Introduction to Russian | UBC |
+| [GERN 304](https://vancouver.calendar.ubc.ca/course-descriptions/courses/gernv-304-german-reading-knowledge-i) | German for Reading Knowledge 1 | UBC |
+
+## Past Courses
+
+I couldn't be bothered to list all my courses so here are the most interesting
+ones. Or the ones that were the most fulfilling.
+
+| Course   | Title | Institution |
+|----------|-------|-------------|
+| [MATH 329](https://vancouver.calendar.ubc.ca/course-descriptions/courses/mathv-329-introduction-abstract-algebra) | Introduction to Group Theory | UBC |
+| [STAT 305](https://www.stat.ubc.ca/previous-courses?subject=STAT&code=305) | Introduction to Statistical Inference | UBC |
+| [MATH 340](https://vancouver.calendar.ubc.ca/course-descriptions/courses/mathv-340-introduction-linear-programming) | Introduction to Linear Programming| UBC |
+| [CPSC 110](https://www.cs.ubc.ca/course/cpsc-v-110) | Computation, Programming, and Programs| UBC |
+| [MATH 101](https://vancouver.calendar.ubc.ca/course-descriptions/courses/mathv-101-integral-calculus-applications) | Integral Calculus with Applications| UBC |

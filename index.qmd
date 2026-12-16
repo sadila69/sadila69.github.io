@@ -1,13 +1,24 @@
 ---
-title: "sadila69.github.io"
+title: "Sadila Jayasinghe"
+about:
+  template: jolla
+  image: images/avatar.png
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/sadila69
 ---
 
-This is a Quarto website.
+*Student in a Bachelor of Science*
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+University of British Columbia
 
-```{r}
-1 + 1
-```
+## About Me
 
-What else is new ?
+Hi! I'm a student at UBC. This website shares the courses I've taken and the projects I've built.
+
+## Education
+
+| Degree              | School                         | Year   |
+|---------------------|--------------------------------|--------|
+| Bachelor of Science | University of British Columbia | fourth |

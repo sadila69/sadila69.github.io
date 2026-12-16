@@ -1,0 +1,13 @@
+---
+title: "R Package"
+date: "2026-11-17"
+description: "An R package I built with devtools for STAT 545 Assignment B2."
+---
+
+## Overview
+
+For STAT 545 Assignment B2, I built an R package using devtools, with documentation and tests.
+
+## Links
+
+- [GitHub repository](https://github.com/UBC-STAT545-F2026/assignmentB2SadilaJayasinghe)

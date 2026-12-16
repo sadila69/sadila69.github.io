@@ -1,16 +1,93 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "sadila69.github.io",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2\n\n\nWhat else is new ?"
+    "text": "Here are some projects I completed in STAT 545 at UBC.\n\n\n\n\n\n\n\n\n\n\n\n\nPalmer Penguins Explorer\n\n\nAn interactive R Shiny app for exploring penguin body mass by species.\n\n\n\n\n\n\nDec 5, 2026\n\n\n\n\n\n\n\n\n\n\n\nR Package\n\n\nAn R package I built with devtools for STAT 545 Assignment B2.\n\n\n\n\n\n\nNov 17, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "projects/r-package.html",
+    "href": "projects/r-package.html",
+    "title": "R Package",
     "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
+    "text": "For STAT 545 Assignment B2, I built an R package using devtools, with documentation and tests."
+  },
+  {
+    "objectID": "projects/r-package.html#overview",
+    "href": "projects/r-package.html#overview",
+    "title": "R Package",
+    "section": "",
+    "text": "For STAT 545 Assignment B2, I built an R package using devtools, with documentation and tests."
+  },
+  {
+    "objectID": "projects/r-package.html#links",
+    "href": "projects/r-package.html#links",
+    "title": "R Package",
+    "section": "Links",
+    "text": "Links\n\nGitHub repository"
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
+    "section": "",
+    "text": "NoteNote\n\n\n\nCourse names link to their descriptions in the UBC course calendar."
+  },
+  {
+    "objectID": "courses.html#current-courses",
+    "href": "courses.html#current-courses",
+    "title": "Courses",
+    "section": "Current Courses",
+    "text": "Current Courses\n\n\n\nCourse\nTitle\nInstitution\n\n\n\n\nSTAT 545\nExploratory Data Analysis\nUBC\n\n\nMATH 319\nIntroduction to Real Analysis\nUBC\n\n\nCHEM 111\nStructure, Bonding, and Equilibrium in Chemistry\nUBC\n\n\nRUSS 101\nIntroduction to Russian\nUBC\n\n\nGERN 304\nGerman for Reading Knowledge 1\nUBC"
+  },
+  {
+    "objectID": "courses.html#past-courses",
+    "href": "courses.html#past-courses",
+    "title": "Courses",
+    "section": "Past Courses",
+    "text": "Past Courses\nI couldn’t be bothered to list all my courses so here are the most interesting ones. Or the ones that were the most fulfilling.\n\n\n\nCourse\nTitle\nInstitution\n\n\n\n\nMATH 329\nIntroduction to Group Theory\nUBC\n\n\nSTAT 305\nIntroduction to Statistical Inference\nUBC\n\n\nMATH 340\nIntroduction to Linear Programming\nUBC\n\n\nCPSC 110\nComputation, Programming, and Programs\nUBC\n\n\nMATH 101\nIntegral Calculus with Applications\nUBC"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Sadila Jayasinghe",
+    "section": "",
+    "text": "Student in a Bachelor of Science\nUniversity of British Columbia"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Sadila Jayasinghe",
+    "section": "About Me",
+    "text": "About Me\nHi! I’m a student at UBC. This website shares the courses I’ve taken and the projects I’ve built."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Sadila Jayasinghe",
+    "section": "Education",
+    "text": "Education\n\n\n\nDegree\nSchool\nYear\n\n\n\n\nBachelor of Science\nUniversity of British Columbia\nfourth"
+  },
+  {
+    "objectID": "projects/shiny-app.html",
+    "href": "projects/shiny-app.html",
+    "title": "Palmer Penguins Explorer",
+    "section": "",
+    "text": "I built this Shiny app for STAT 545 Assignment B3. Users pick a penguin species, and the app shows a histogram of body mass, a table of the data, and a count of matching penguins."
+  },
+  {
+    "objectID": "projects/shiny-app.html#overview",
+    "href": "projects/shiny-app.html#overview",
+    "title": "Palmer Penguins Explorer",
+    "section": "",
+    "text": "I built this Shiny app for STAT 545 Assignment B3. Users pick a penguin species, and the app shows a histogram of body mass, a table of the data, and a count of matching penguins."
+  },
+  {
+    "objectID": "projects/shiny-app.html#links",
+    "href": "projects/shiny-app.html#links",
+    "title": "Palmer Penguins Explorer",
+    "section": "Links",
+    "text": "Links\n\nTry the app\nGitHub repository"
   }
 ]

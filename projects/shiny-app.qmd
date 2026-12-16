@@ -1,0 +1,14 @@
+---
+title: "Palmer Penguins Explorer"
+date: "2026-12-05"
+description: "An interactive R Shiny app for exploring penguin body mass by species."
+---
+
+## Overview
+
+I built this Shiny app for STAT 545 Assignment B3. Users pick a penguin species, and the app shows a histogram of body mass, a table of the data, and a count of matching penguins.
+
+## Links
+
+- [Try the app](https://01a244a9-87d5-d053-ea5d-2885f884d7d2.share.connect.posit.cloud/)
+- [GitHub repository](https://github.com/UBC-STAT545-F2026/assignmentB3-Sadila-Jayasinghe)
